@@ -5,7 +5,7 @@ import { useStore } from "../core/store.js";
 import { ContactsModal } from "./Contacts.js";
 
 const CONTACTS = [
-  { en: "Veterinary Emergency", ar: "طوارئ بيطرية", tel: "+97137554444", sub: "Al Ain Vet Clinic" },
+  { en: "Veterinary Emergency", ar: "طوارئ بيطرية", tel: "800555", sub: "Al Dhafra Gov. Agri & Vet Services" },
   { en: "Farm Authority (ADAFSA)", ar: "هيئة أبوظبي للزراعة", tel: "+97128181111", sub: "Agriculture & Food Safety" },
   { en: "Fire & Rescue", ar: "الدفاع المدني", tel: "997", sub: "Civil Defence" },
   { en: "Police", ar: "الشرطة", tel: "999", sub: "Emergency" },
