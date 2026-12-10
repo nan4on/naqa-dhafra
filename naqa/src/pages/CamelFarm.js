@@ -427,7 +427,7 @@ function CamelProfile({ camel, onBack }) {
     <${Collapsible} title=${t("Location", "الموقع")} icon=${MapPin} defaultOpen=${false}>
       <div class="grid grid-2">
         <div class="field"><label>${t("Paddock / pen", "الحظيرة")}</label><input class="input" value=${camel.paddock || ""} onInput=${fld("paddock")} placeholder=${t("North Pen A", "حظيرة الشمال أ")} /></div>
-        <div class="field"><label>${t("GPS coordinates", "إحداثيات GPS")}</label><input class="input" value=${camel.gps || ""} onInput=${fld("gps")} placeholder="24.2075, 55.7447" /></div>
+        <div class="field"><label>${t("GPS coordinates", "إحداثيات GPS")}</label><input class="input" value=${camel.gps || ""} onInput=${fld("gps")} placeholder="23.1300, 53.7700" /></div>
       </div>
     <//>
 

@@ -35,7 +35,7 @@ export const SEED = {
       lastVetVisit: shiftDate(-45), vetName: "Dr. Salim Al Marar",
       conditions: "", insurance: "INS-2231",
       pregnant: true, conceptionDate: shiftDate(-270), expectedBirth: shiftDate(120), sireTag: "UAE-0011", damTag: "UAE-0007",
-      paddock: "North Pen A", gps: "24.2071, 55.7449",
+      paddock: "North Pen A", gps: "23.1312, 53.7695",
     },
     {
       id: "camel_seed_2",
@@ -61,7 +61,7 @@ export const SEED = {
       lastVetVisit: shiftDate(-20), vetName: "Dr. Salim Al Marar",
       conditions: "Mild dental wear.", insurance: "INS-2232",
       usedForBreeding: true, sireTag: "UAE-0003", damTag: "UAE-0005",
-      paddock: "South Pen B", gps: "24.2068, 55.7461",
+      paddock: "South Pen B", gps: "23.1306, 53.7714",
     },
     {
       id: "camel_seed_3",
