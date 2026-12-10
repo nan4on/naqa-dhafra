@@ -120,7 +120,7 @@ Then open **http://localhost:8000** (the backend also serves the frontend).
 
 ## Team
 
-Youssef Mohamed Ahmed · Abdallah M. H. Qudaih · Hanan Zyad Aljaber · Siraj El Andary · Mazen Mohamed Awadalla
+Abdallah M. H. Qudaih · Hanan Zyad Aljaber · Siraj El Andary 
 
 **Institution:** Abu Dhabi University, Al Ain
 **Hackathon:** Tatweer Hackathon 2026 · Al Dhafra edition · Track 1 — Environment
