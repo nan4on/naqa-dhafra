@@ -1,4 +1,4 @@
-const CACHE = 'naqa-v2';
+const CACHE = 'naqa-v3';
 
 // Pre-cache the full app shell on install.
 // Uses Promise.allSettled so one slow/missing file never blocks the SW.
